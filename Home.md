@@ -1,6 +1,6 @@
 <h1>Spring-Boot command line</h1>
-<b> mvnw.cmd package </b>
-> mvnw package
-> mvnw spring-boot:run
-> mvnw test
+<b> mvnw.cmd package \n </b>
+<b> mvnw package </b>
+<b> mvnw spring-boot:run </b>
+<b> mvnw test </b>
 
